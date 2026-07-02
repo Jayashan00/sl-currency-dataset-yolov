@@ -1,0 +1,15 @@
+names:
+- 1 ruppees
+- 10 ruppees
+- 100 ruppees
+- 1000 ruppees
+- 2 ruppees
+- 20 ruppees
+- 5 ruppees
+- 50 ruppees
+- 500 ruppees
+- 5000 ruppees
+nc: 10
+test: D:\New folder (39)\archive (1)\sl-currency-dataset-yolov\test\images
+train: D:\New folder (39)\archive (1)\sl-currency-dataset-yolov\train\images
+val: D:\New folder (39)\archive (1)\sl-currency-dataset-yolov\valid\images
